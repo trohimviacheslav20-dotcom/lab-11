@@ -1,0 +1,12 @@
+.place-card__like-button {
+    width: 25px;
+    height: 25px;
+    background: url("../../../images/like-icon.png") center no-repeat;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.place-card__like-button:hover {
+    opacity: 0.5;
+}

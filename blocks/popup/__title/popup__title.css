@@ -1,0 +1,15 @@
+.popup__title {
+    margin: 0 0 54px;
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1.2;
+    color: #000;
+}
+
+@media screen and (max-width: 768px) {
+
+    .popup__title {
+        font-size: 18px;
+        margin-bottom: 75px;
+    }
+}

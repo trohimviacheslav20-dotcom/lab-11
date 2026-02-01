@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проект 5</title>
+    <link rel="stylesheet" href="./pages/index.css">
+</head>
+
+<body class="page">
+
+    <header class="header">
+            <img src="./images/logo.svg" alt="Логотип" class="header__logo">
+    </header>
+
+    <main class="content">
+
+        <section class="profile">
+            <div class="profile__avatar-edit">
+                <img src="./images/image.jpg" alt="Аватар пользователя" class="profile__avatar">
+            </div>
+            <div class="profile__info">
+                <div class="profile__edit-user">
+                    <h1 class="profile__name">Жак-Ив Кусто</h1>
+                    <button class="profile__edit-button" type="button" aria-label="Редактировать профиль">
+                        <img src="./images/edit-icon.svg">
+                    </button>
+                </div>
+                <h2 class="profile__occupation">Исследователь океана</h2>
+            </div>
+            <button class="profile__add-button" type="button" aria-label="Добавить новое место"></button>
+        </section>
+
+        <section class="places">
+            <ul class="places__list">
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__copyright">&copy; 2025 Mesto Russia</p>
+    </footer>
+
+    <div class="popup popup_type_edit-profile">
+        <div class="popup__overlay"></div>
+        <div class="popup__container">
+            <button class="popup__close-button" type="button" aria-label="Закрыть попап"></button>
+            <h2 class="popup__title">Редактировать профиль</h2>
+            <form class="popup__form" name="editProfileForm" novalidate>
+                <div class="popup__field">
+                    <input type="text" class="popup__input popup__input_type_name" name="name"
+                           placeholder="Имя" required minlength="2" maxlength="40">
+                    <span class="popup__error"></span>
+                </div>
+                <div class="popup__field">
+                    <input type="text" class="popup__input popup__input_type_occupation" name="occupation"
+                           placeholder="О себе" required minlength="2" maxlength="200">
+                    <span class="popup__error"></span>
+                </div>
+                <button type="submit" class="popup__save-button">Сохранить</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./scripts/index.js"></script>
+</body>
+</html>
+
